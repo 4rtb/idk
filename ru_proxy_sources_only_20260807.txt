@@ -1,0 +1,240 @@
+# RU / ANTI-RKN / WHITE-LIST PROXY SOURCE CATALOG
+# Generated: 2026-08-07
+# Purpose: catalog of Russian / Russia-focused public proxy/VPN config sources and related mirrors.
+# Format sections are human-readable. Lines with pipes use: URL | CATEGORY | NAME | NOTE
+# Important: this is a source map, not a trust list. Public nodes may be dead, logged, duplicated, unsafe, or unsuitable for sensitive accounts.
+# Avoid putting personal subscription URLs/tokens into public converters or GitHub repos.
+
+
+============================================================
+A) RU-FOCUSED REPOSITORIES / PROJECT PAGES
+============================================================
+
+https://github.com/igareck/vpn-configs-for-russia | repo | igareck/vpn-configs-for-russia | Russia-tested public VPN configs; black/white CIDR/SNI lists; auto-checks claimed.
+https://github.com/AvenCores/goida-vpn-configs | repo | AvenCores/goida-vpn-configs | RU-oriented public config aggregator / GOIDA mirrors.
+https://github.com/kort0881/vpn-vless-configs-russia | repo | kort0881/vpn-vless-configs-russia | Russia-focused VLESS/VMess/SS configs with validation/rotation claims.
+https://github.com/kort0881/vpn-checker-backend | repo | kort0881/vpn-checker-backend | Backend/checker for proxy/VPN configs; monitoring/metrics, not only a source list.
+https://github.com/kort0881/russia-whitelist | repo | kort0881/russia-whitelist | Russian whitelist/routing database; related, not necessarily node list.
+https://github.com/ByeWhiteLists/ByeWhiteLists2 | repo | ByeWhiteLists/ByeWhiteLists2 | Whitelist-bypass oriented config/list source.
+https://github.com/SilentGhostCodes/WhiteListVpn | repo | SilentGhostCodes/WhiteListVpn | Whitelist/blacklist public config source.
+https://github.com/Hidashimora/free-vpn-anti-rkn | repo | Hidashimora/free-vpn-anti-rkn | Shortened lists derived from AvenCores + igareck.
+https://github.com/nikita29a/FreeProxyList | repo | nikita29a/FreeProxyList | Russia-framed mirror of upstream proxy sources; mirror/1..26.
+https://gitverse.ru/RUVIPIEN/russian-white-bolt | repo | RUVIPIEN/russian-white-bolt | RU white-list/VPN mirror/catalog on GitVerse.
+https://gitverse.ru/RUVIPIEN/russian-white-bolt_fix | repo | RUVIPIEN/russian-white-bolt_fix | Fork/fix variant of RU white-list/VPN mirror/catalog on GitVerse.
+https://github.com/CidVpn/cid-vpn-config | repo | CidVpn/cid-vpn-config | RU/open-source config keys from public sources.
+https://github.com/EtoNeYaProject/etoneyaproject.github.io | repo | EtoNeYaProject/etoneyaproject.github.io | Public RU/NekoBox-style raw config source and CDN mirror.
+https://whiteprime.github.io/xraycheck/ | site | WhitePrime xraycheck | Available/checked xray config lists.
+https://github.com/3inker/v2ray-subscription | repo | 3inker/v2ray-subscription | Possibly RU-related v2ray subscription source; verify before trusting.
+
+
+============================================================
+B) IGARECK RAW SOURCE FILES
+============================================================
+
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt | cidr | WHITE CIDR RU Checked | Checked whitelist CIDR list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt | cidr | WHITE CIDR RU All | Full whitelist CIDR list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt | nekobox | WHITE SNI RU All | Full whitelist SNI list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt | vless | VLESS Reality White Lists RU Mobile | Mobile-oriented whitelist VLESS Reality.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile-2.txt | vless | VLESS Reality White Lists RU Mobile 2 | Mobile-oriented whitelist VLESS Reality, second list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt | v2ray | BLACK VLESS RUS | Black-list/general VLESS Russia list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt | v2ray | BLACK VLESS RUS Mobile | Mobile black-list/general VLESS Russia list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt | v2ray | BLACK SS+All RUS | Mixed/SS black-list/general list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_TOP100.txt | tor/happ | TOR Bridges TOP100 | Tor bridge list.
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_ALL.txt | tor/happ | TOR Bridges ALL | Tor bridge full list.
+
+# igareck full repository mirrors mentioned by the project/readme ecosystem:
+https://gitlab.com/igareck/vpn-configs-for-russia | repo-mirror | igareck GitLab mirror | Full mirror of repo.
+https://codeberg.org/igareck/vpn-configs-for-russia | repo-mirror | igareck Codeberg mirror | Full mirror of repo.
+https://gitea.com/igareck/vpn-configs-for-russia | repo-mirror | igareck Gitea mirror | Full mirror of repo.
+https://bitbucket.org/igareck/vpn-configs-for-russia | repo-mirror | igareck Bitbucket mirror | Full mirror of repo.
+https://git.sr.ht/~igareck/vpn-configs-for-russia | repo-mirror | igareck SourceHut mirror | Full mirror of repo.
+
+
+============================================================
+C) KORT0881 RAW SOURCE FILES
+============================================================
+
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/vless.txt | v2ray | Kort VLESS Clean | Clean VLESS list.
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt | v2ray | Kort VLESS RU SNI | RU SNI-focused VLESS list.
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/vmess.txt | v2ray | Kort VMess Clean | Clean VMess list.
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/trojan.txt | v2ray | Kort Trojan Clean | Clean Trojan list.
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/ss.txt | v2ray | Kort SS Clean | Clean Shadowsocks list.
+
+
+============================================================
+D) AVENCORES GOIDA MIRRORS 1-26
+============================================================
+
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/1.txt | vless/misc | GOIDA mirror 1 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/2.txt | vless/misc | GOIDA mirror 2 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/3.txt | vless/misc | GOIDA mirror 3 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/4.txt | vless/misc | GOIDA mirror 4 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/5.txt | vless/misc | GOIDA mirror 5 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/6.txt | vless/misc | GOIDA mirror 6 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/7.txt | vless/misc | GOIDA mirror 7 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/8.txt | vless/misc | GOIDA mirror 8 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/9.txt | vless/misc | GOIDA mirror 9 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/10.txt | vless/misc | GOIDA mirror 10 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/11.txt | vless/misc | GOIDA mirror 11 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/12.txt | vless/misc | GOIDA mirror 12 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/13.txt | vless/misc | GOIDA mirror 13 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/14.txt | vless/misc | GOIDA mirror 14 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/15.txt | vless/misc | GOIDA mirror 15 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/16.txt | vless/misc | GOIDA mirror 16 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/17.txt | vless/misc | GOIDA mirror 17 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/18.txt | vless/misc | GOIDA mirror 18 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/19.txt | vless/misc | GOIDA mirror 19 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/20.txt | vless/misc | GOIDA mirror 20 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/21.txt | vless/misc | GOIDA mirror 21 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/22.txt | vless/misc | GOIDA mirror 22 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/23.txt | vless/misc | GOIDA mirror 23 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/24.txt | vless/misc | GOIDA mirror 24 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/25.txt | vless/misc | GOIDA mirror 25 | Direct AvenCores mirror.
+https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/26.txt | vless/misc | GOIDA mirror 26 | Direct AvenCores mirror.
+
+
+============================================================
+E) ETONEYA / BYEWHITELISTS / SILENTGHOST / OTHER RU WHITE-LIST SOURCES
+============================================================
+
+https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/1 | nekobox | EtoNeYa Raw 1 | Public raw list.
+https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/2 | nekobox | EtoNeYa Raw 2 | Public raw list.
+https://cdn.jsdelivr.net/gh/EtoNeYaProject/EtoNeYaProject.github.io@refs/heads/main/1 | nekobox | EtoNeYa CDN 1 | CDN mirror.
+https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/general.txt | nekobox | EtoNeYa General | General list.
+https://etoneya.a9fm.site/2 | nekobox | EtoNeYa Main | External mirror.
+
+https://raw.githubusercontent.com/ByeWhiteLists/ByeWhiteLists2/refs/heads/main/ByeWhiteLists2.txt | nekobox | ByeWhiteLists 2 | Public whitelist list.
+https://raw.githubusercontent.com/SilentGhostCodes/WhiteListVpn/refs/heads/main/Whitelist.txt | nekobox | SilentGhost Whitelist 1 | Public whitelist list.
+https://raw.githubusercontent.com/SilentGhostCodes/WhiteListVpn/refs/heads/main/Whitelist%20№2.txt | nekobox | SilentGhost Whitelist 2 | Public whitelist list.
+https://raw.githubusercontent.com/SilentGhostCodes/WhiteListVpn/refs/heads/main/BlackList.txt | v2ray | SilentGhost Blacklist | Public blacklist/general list.
+
+https://gitverse.ru/api/repos/cid-uskoritel/cid-white/raw/branch/master/whitelist.txt | nekobox | CID White List | GitVerse raw whitelist.
+https://nowmeow.pw/8ybBd3fdCAQ6Ew5H0d66Y1hMbh63GpKUtEXQClIu/whitelist | nekobox | NowMeow Whitelist | External public whitelist endpoint.
+https://wlrus.lol/confs/blackl.txt | v2ray | WLRUS Black List | External public blacklist/general endpoint.
+https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/selected.txt | nekobox | ByWarm Selected | GitVerse raw selected list.
+https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/wl.txt | nekobox | ByWarm WL | GitVerse raw whitelist.
+https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/merged.txt | nekobox | ByWarm Merged | GitVerse raw merged list.
+https://s3c3.001.gpucloud.ru/wlr/merged.txt | nekobox | GPU Cloud Merged | Object-storage public merged list.
+
+https://whiteprime.github.io/xraycheck/configs/white-list_available | v2ray | WhitePrime Available WL | Available whitelist configs.
+https://whiteprime.github.io/xraycheck/configs/available | v2ray | WhitePrime Available | Available configs.
+https://whiteprime.github.io/xraycheck/configs/available_st | v2ray | WhitePrime Available ST | Available ST configs.
+https://whiteprime.github.io/xraycheck/configs/white-list_available_st | v2ray | WhitePrime WL ST | Available whitelist ST configs.
+
+https://alley.serv00.net/1 | nekobox | Alley Config 1 | External public list.
+https://alley.serv00.net/2 | nekobox | Alley Config 2 | External public list.
+
+
+============================================================
+F) HIDASHIMORA SHORT/FULL LISTS 1-34
+============================================================
+# Note: Hidashimora is itself a derivative layer: 1-26 are based on AvenCores, 27-34 on igareck.
+
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.1.txt | v2ray | Hidashimora 1.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.2.txt | v2ray | Hidashimora 1.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/2.1.txt | v2ray | Hidashimora 2.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/2.2.txt | v2ray | Hidashimora 2.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/3.1.txt | v2ray | Hidashimora 3.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/3.2.txt | v2ray | Hidashimora 3.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/4.1.txt | v2ray | Hidashimora 4.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/4.2.txt | v2ray | Hidashimora 4.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/5.1.txt | v2ray | Hidashimora 5.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/5.2.txt | v2ray | Hidashimora 5.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/6.1.txt | v2ray | Hidashimora 6.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/6.2.txt | v2ray | Hidashimora 6.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/7.1.txt | v2ray | Hidashimora 7.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/7.2.txt | v2ray | Hidashimora 7.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/8.1.txt | v2ray | Hidashimora 8.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/8.2.txt | v2ray | Hidashimora 8.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/9.1.txt | v2ray | Hidashimora 9.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/9.2.txt | v2ray | Hidashimora 9.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/10.1.txt | v2ray | Hidashimora 10.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/10.2.txt | v2ray | Hidashimora 10.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/11.1.txt | v2ray | Hidashimora 11.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/11.2.txt | v2ray | Hidashimora 11.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/12.1.txt | v2ray | Hidashimora 12.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/12.2.txt | v2ray | Hidashimora 12.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/13.1.txt | v2ray | Hidashimora 13.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/13.2.txt | v2ray | Hidashimora 13.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/14.1.txt | v2ray | Hidashimora 14.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/14.2.txt | v2ray | Hidashimora 14.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/15.1.txt | v2ray | Hidashimora 15.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/15.2.txt | v2ray | Hidashimora 15.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/16.1.txt | v2ray | Hidashimora 16.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/16.2.txt | v2ray | Hidashimora 16.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/17.1.txt | v2ray | Hidashimora 17.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/17.2.txt | v2ray | Hidashimora 17.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/18.1.txt | v2ray | Hidashimora 18.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/18.2.txt | v2ray | Hidashimora 18.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/19.1.txt | v2ray | Hidashimora 19.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/19.2.txt | v2ray | Hidashimora 19.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/20.1.txt | v2ray | Hidashimora 20.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/20.2.txt | v2ray | Hidashimora 20.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/21.1.txt | v2ray | Hidashimora 21.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/21.2.txt | v2ray | Hidashimora 21.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/22.1.txt | v2ray | Hidashimora 22.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/22.2.txt | v2ray | Hidashimora 22.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/23.1.txt | v2ray | Hidashimora 23.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/23.2.txt | v2ray | Hidashimora 23.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/24.1.txt | v2ray | Hidashimora 24.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/24.2.txt | v2ray | Hidashimora 24.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/25.1.txt | v2ray | Hidashimora 25.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/25.2.txt | v2ray | Hidashimora 25.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/26.1.txt | v2ray | Hidashimora 26.1 | Short list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/26.2.txt | v2ray | Hidashimora 26.2 | Full list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/27.txt | v2ray | Hidashimora 27 | igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/28.1.txt | v2ray | Hidashimora 28.1 | Short igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/28.2.txt | v2ray | Hidashimora 28.2 | Full igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/29.txt | v2ray | Hidashimora 29 | igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/30.txt | v2ray | Hidashimora 30 | igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/31.txt | v2ray | Hidashimora 31 | igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/32.1.txt | v2ray | Hidashimora 32.1 | Short igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/32.2.txt | v2ray | Hidashimora 32.2 | Full igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/33.1.txt | v2ray | Hidashimora 33.1 | Short igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/33.2.txt | v2ray | Hidashimora 33.2 | Full igareck-derived list.
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/34.txt | v2ray | Hidashimora 34 | igareck-derived list.
+
+
+============================================================
+G) NIKITA29A FREEPROXYLIST MIRRORS 1-26
+============================================================
+# Note: upstream source URLs are encrypted in src/sync.py and decrypted in GitHub Actions with URLS_SECRET_KEY.
+# One sampled mirror was mostly tagged [OpenRay], so treat these as opaque upstream mirrors.
+
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/1.txt | mirror | nikita29a mirror 1 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/2.txt | mirror | nikita29a mirror 2 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/3.txt | mirror | nikita29a mirror 3 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/4.txt | mirror | nikita29a mirror 4 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/5.txt | mirror | nikita29a mirror 5 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/6.txt | mirror | nikita29a mirror 6 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/7.txt | mirror | nikita29a mirror 7 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/8.txt | mirror | nikita29a mirror 8 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/9.txt | mirror | nikita29a mirror 9 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/10.txt | mirror | nikita29a mirror 10 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/11.txt | mirror | nikita29a mirror 11 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/12.txt | mirror | nikita29a mirror 12 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/13.txt | mirror | nikita29a mirror 13 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/14.txt | mirror | nikita29a mirror 14 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/15.txt | mirror | nikita29a mirror 15 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/16.txt | mirror | nikita29a mirror 16 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/17.txt | mirror | nikita29a mirror 17 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/18.txt | mirror | nikita29a mirror 18 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/19.txt | mirror | nikita29a mirror 19 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/20.txt | mirror | nikita29a mirror 20 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/21.txt | mirror | nikita29a mirror 21 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/22.txt | mirror | nikita29a mirror 22 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/23.txt | mirror | nikita29a mirror 23 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/24.txt | mirror | nikita29a mirror 24 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/25.txt | mirror | nikita29a mirror 25 | Opaque upstream mirror.
+https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/26.txt | mirror | nikita29a mirror 26 | Opaque upstream mirror.
+
+
+============================================================
+H) RU-RELATED ROUTING / TOOLING / NOT PURE NODE SOURCES
+============================================================
+# These are related to Russian routing / anti-blocking workflows, but not necessarily subscription node sources.
+
+https://github.com/dignezzz/routing | routing-rules | DigneZzZ/routing | Sing-box/routing rule bundles; includes RKN bypass domains according to search result.
+https://github.com/bol-van/zapret | tool | bol-van/zapret | Anti-DPI/desync tool, not proxy nodes.
+https://github.com/dag05rus/NO-RKN-PC | tool | dag05rus/NO-RKN-PC | Russia-focused tool from GitHub topic; verify manually.
+
